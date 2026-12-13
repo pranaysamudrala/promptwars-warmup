@@ -2,6 +2,10 @@
 
 **ChefSync** is a beautiful, glassmorphic client-side web application designed to optimize your culinary routine. It leverages Google Gemini AI to generate custom, daily step-by-step cooking checklists, structured meal plans, itemized grocery lists, and smart ingredient substitutions based on your schedule, diet, and budget constraints.
 
+**🔗 Live demo: [promptwars-warmup-chi.vercel.app](https://promptwars-warmup-chi.vercel.app)**. Works in demo mode with no API key.
+
+![ChefSync screenshot](docs/screenshot.png)
+
 ---
 
 ## 🌟 Key Features
